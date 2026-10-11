@@ -1,0 +1,8 @@
+build/
+build-*/
+__pycache__/
+*.uf2
+*.elf
+*.bin
+.venv/
+.claude/
