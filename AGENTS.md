@@ -19,5 +19,10 @@ instructions below.
   as `rx:` lines over RTT; use that, not the `tx:` line, as evidence a frame
   left the LED. Record hardware runs in
   `docs/hardware-verification.md`.
+- Install to the SD card with `tools/install_app.py` (it wraps `fw
+  install-app`, which on macOS fails with "Permission denied: '/Volumes/NO
+  NAME/apps'" because it writes before the card is mounted). Pass `--port`
+  for MAIN's serial port (the "FW2 ... FreeWili" device), as pyfwfinder may
+  find nothing, and `--folder ir` to install under `/apps/ir/`.
 - Bump `VERSION` in `CMakeLists.txt` for every release and attach the
   validated `build/lgremote.uf2` to the GitHub release.

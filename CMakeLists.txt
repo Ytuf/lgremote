@@ -23,6 +23,6 @@ target_link_libraries(lgremote PRIVATE freewili2_bsp)
 # rail (ioexp_ir_pwr).
 fw2_display_app(lgremote
     POWER_ZONES DISPLAY SENSORS
-    VERSION 001
-    DESCRIPTION "LG TV infrared remote: power, volume, channels, navigation, number pad and media keys"
+    VERSION 002
+    DESCRIPTION "LG TV and Roku infrared remote: power, volume, channels, navigation, number pad and media keys"
     REPOSITORY "https://github.com/Ytuf/lgremote")
